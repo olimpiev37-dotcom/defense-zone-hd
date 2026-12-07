@@ -1,0 +1,11 @@
+{
+  "appId": "com.example.defensezonehd",
+  "appName": "Defense Zone HD",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
